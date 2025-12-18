@@ -1,0 +1,56 @@
+body,html{
+    width: 100%;
+    height: 100%;
+    border:0;
+    margin:0;
+    padding:0;
+    background-image:url("../img/fondo.svg");
+}
+img {
+  user-select: none; 
+  -webkit-user-drag: none;
+}
+body{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+#grid{
+    position: absolute;
+    display: grid;
+    top: 11.9%;
+    left: 12.2%;
+    grid-template-columns: repeat(3, 1fr); 
+    grid-template-rows: repeat(3, 1fr);
+    width:75.5%;
+    height: 75.2%;
+}
+.canvasCotainer{
+    position: relative;
+    display: block;
+}
+.casilla{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+}
+.casilla img{
+    width:70%;
+    height:70%;
+}
+.casilla img:not([src]) {
+    display: none;
+}
+
+#pantalla{
+    position: relative;
+    
+}
+
+@keyframes ganador {
+    from{opacity:100%;}
+    to{opacity:10%;}
+}
