@@ -24,6 +24,9 @@ function ComprobarGanador() {
         if (a != null && a === b && a === c) {
             patron.forEach(i => {
                 casillas[i].querySelector("img").style = "animation: ganador 0.5s linear 0s 5;"
+                setTimeout( ()=>{
+                        location.reload(true);
+                },2900);
             })
             return patron
         };
@@ -39,7 +42,7 @@ const pantalla = document.getElementById("pantalla");
 pantalla.width = 200;
 pantalla.height = 200;
 //pantalla.style.border = "2px solid";
-pantalla.src = "img/ahora2.svg";
+pantalla.src = "img/ahora2_preview_rev_1.png";
 autoResize();
 window.addEventListener('resize', autoResize);
 
