@@ -1,8 +1,16 @@
 function autoResize() {
-    const scale = Math.min(
-        (window.innerWidth /1.6)/ pantalla.width,
-        (window.innerHeight/1.6) / pantalla.height
-    );
+     let scale=0;
+    if(window.innerWidth>768){
+         scale = Math.min(
+            (window.innerWidth /1.6)/ pantalla.width,
+            (window.innerHeight/1.6) / pantalla.height
+        );
+    }else{
+         scale = Math.min(
+            window.innerWidth / pantalla.width,
+            window.innerHeight / pantalla.height
+        );
+    }
     pantalla.width = pantalla.height * scale;
     pantalla.height = pantalla.height * scale;
 }
